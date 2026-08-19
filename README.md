@@ -1,3 +1,5 @@
+
+
 # A Lung Nodule Dataset with Histopathology-based Cancer Type Annotation
 This repository contains Python code that may be used when using datasets
 
@@ -69,7 +71,7 @@ This repository contains Python code that may be used when using datasets
 ## Usage
 * Ensure that datasets are prepared in advance
 * You can preprocess 3D/2D data using `augment.py` or `augment_2D.py`, e.g.:
-  `python augment.py --data-path your_data_path --output-path your_save_path`.
+  `python augment.py --data-path your_data_path --output-path your_save_path --csv-dir your_csv_path --csv-save your_csv_save_path`.
 * If you want to perform classification tasks, you can use `classification/train.py`, e.g.:
   `python train.py --epoch 50 --batch-size 16 --weights your_weights_file_path`
 * If you want to perform the detection task, you can use `detection/train.py`, e.g.:
